@@ -1,0 +1,149 @@
+1. **Por qué Python cambió el mundo**
+   Qué es Python, por qué tantas empresas y comunidades lo usan, casos de uso reales y visión general del libro: de cero absoluto a desarrollador avanzado capaz de automatizar tareas, crear APIs, GUIs y scripts profesionales.
+
+2. **Instalación, IDEs y primer script**
+   Descarga e instalación en Windows, Linux y macOS, configuración básica de terminal, uso de VS Code y otros IDEs. Tu primer “hola mundo” y cómo ejecutar scripts desde la consola sin dolor.
+
+3. **Fundamentos de programación desde cero**
+   Qué es programar, entrada-proceso-salida, variables, memoria, errores típicos de principiantes y cómo desarrollar el pensamiento algorítmico sin necesidad de conocimientos previos de informática.
+
+4. **Tipos de datos: números, texto y booleanos**
+   Enteros, flotantes, operaciones aritméticas, cadenas, formateo moderno con f-strings, caracteres especiales, valores lógicos True/False y cómo combinarlos para modelar información del mundo real.
+
+5. **Colecciones I: listas y tuplas**
+   Creación, acceso por índice, slicing, mutabilidad, métodos esenciales (`append`, `sort`, `reverse`) y patrones de uso. Cuándo elegir una lista y cuándo una tupla en tus programas.
+
+6. **Colecciones II: diccionarios y conjuntos**
+   Claves y valores, iteración sobre diccionarios, operaciones con sets para eliminar duplicados, intersecciones y diferencias. Casos prácticos: contar palabras, agrupar datos y construir pequeñas bases de conocimiento.
+
+7. **Operadores, expresiones y precedencia**
+   Operadores aritméticos, lógicos, de comparación, asignaciones compuestas y orden de evaluación. Cómo escribir expresiones legibles, evitar ambigüedades y depurar cálculos complejos.
+
+8. **Control de flujo I: condicionales anidados**
+   `if`, `elif`, `else`, expresiones condicionales, hábitos de sangría correcta y construcción de árboles de decisión. Implementar reglas de negocio sencillas con ejemplos cercanos a la vida diaria.
+
+9. **Control de flujo II: bucles y patrones**
+   Bucles `for` y `while`, instrucciones `break` y `continue`, iteración sobre colecciones y rangos. Patrones clásicos: contadores, acumuladores, búsqueda de máximos y mínimos sin usar librerías externas.
+
+10. **Funciones: trocear el problema**
+    Definición, parámetros, valores de retorno, documentación con docstrings y ámbito de variables. Cómo pensar en funciones como bloques reutilizables y diseñar APIs internas limpias desde el primer día.
+
+11. **Estructuras algorítmicas clásicas**
+    Algoritmos secuenciales, decisiones, repeticiones y combinación de estos bloques. Diagramas de flujo sencillos y traducción directa de la idea a código Python para perder el miedo a la palabra “algoritmia”.
+
+12. **Complejidad: pensar en eficiencia sin fórmulas raras**
+    Idea intuitiva de Big-O, qué significa que algo sea lineal, cuadrático o logarítmico. Comparación práctica de diferentes soluciones en tiempo real midiendo tiempos con Python.
+
+13. **Algoritmos de búsqueda**
+    Búsqueda lineal, búsqueda binaria, requisitos de ordenamiento previo, casos de uso. Implementación paso a paso y comparación de rendimiento con listas pequeñas y grandes.
+
+14. **Algoritmos de ordenamiento**
+    Bubble sort, insertion sort, selection sort y una introducción a sort nativo de Python (Timsort). Ventajas, desventajas y cuándo confiar en la biblioteca estándar en lugar de reinventar la rueda.
+
+15. **Módulos y paquetes: organizar el caos**
+    Importación de módulos, creación de tus propios archivos reutilizables, estructura de paquetes, `__init__.py` y buenas prácticas para proyectos que empiezan a crecer más allá de un solo archivo.
+
+16. **Entornos virtuales y gestión de dependencias**
+    Por qué aislar proyectos, uso de `venv`, `pip`, archivos `requirements.txt` y alternativas modernas como `pipx` o `pip-tools`. Evitar el clásico “en mi máquina funciona” desde el inicio.
+
+17. **Entrada y salida: hablar con el usuario**
+    Uso de `input`, argumentos de línea de comandos con `sys.argv` y salida formateada. Creación de pequeños asistentes interactivos que responden a las decisiones del usuario en tiempo real.
+
+18. **Manejo de archivos y carpetas**
+    Leer y escribir archivos de texto y CSV, rutas relativas y absolutas, exploración del sistema de archivos con `os` y `pathlib`. Scripts para ordenar documentos y hacer pequeños backups.
+
+19. **Errores, excepciones y depuración**
+    Tipos de errores frecuentes, uso de `try/except`, `finally`, lanzamiento de excepciones propias y mensajes claros. Introducción al depurador del IDE para entender qué pasa dentro del programa.
+
+20. **Programación orientada a objetos I: clases básicas**
+    Conceptos de clase, objeto, atributos y métodos. Modelar entidades simples (Usuario, Producto, Pedido) y entender cómo Python implementa la POO sin abrumar con teoría académica.
+
+21. **Programación orientada a objetos II: herencia y composición**
+    Subclases, métodos sobrescritos, `super()`, uso de composición en lugar de herencia excesiva. Ejemplos con jerarquías simples que se conectan con casos reales de aplicaciones.
+
+22. **POO avanzada: propiedades, métodos especiales y dataclasses**
+    Métodos `__str__`, `__repr__`, operadores sobrecargados, propiedades con `@property` y uso de `dataclasses` para crear objetos de datos limpios y concisos con poco código.
+
+23. **Scripting para administración de sistemas**
+    Automatizar tareas repetitivas: renombrar archivos, monitorear carpetas, ejecutar comandos externos con `subprocess`. Pequeñas herramientas que ahorran tiempo a cualquier usuario avanzado.
+
+24. **Expresiones regulares sin trauma**
+    Concepto de patrón, búsqueda, reemplazo y validación. Uso del módulo `re` con ejemplos prácticos: limpiar textos, validar emails, extraer datos de logs y procesar cadenas complejas.
+
+25. **Trabajando con fechas, horas y zonas horarias**
+    Módulos `datetime`, `time` y `zoneinfo`, creación y formateo de fechas, diferencias de tiempo y programación de tareas. Ejemplos orientados a logs, reportes y automatizaciones.
+
+26. **Consumo de APIs web: tu script hablando con el mundo**
+    HTTP básico, peticiones con `requests`, manejo de JSON, autenticación y paginación. Construir scripts que consultan servicios externos (clima, criptomonedas, redes sociales) de forma robusta.
+
+27. **Web scraping responsable**
+    Obtener información de páginas web con `requests` y `BeautifulSoup`, seleccionar elementos HTML y guardar datos en CSV. Normas éticas, legales y límites para no abusar de los sitios.
+
+28. **Bases de datos I: SQLite desde cero**
+    Conceptos de tablas, filas y columnas. Crear una base de datos local con `sqlite3`, ejecutar consultas básicas, insertar, actualizar y borrar registros desde scripts Python sencillos.
+
+29. **Bases de datos II: ORM y modelos de datos**
+    Qué es un ORM, ventajas frente a escribir SQL a mano. Introducción a SQLAlchemy o similar, definición de modelos, relaciones y migraciones básicas para aplicaciones más grandes.
+
+30. **Testing: que tu código demuestre que funciona**
+    Por qué testear, tipos de pruebas, uso de `unittest` y `pytest`, aserciones y organización de archivos de test. Construir una pequeña suite que te permita tocar el código sin miedo.
+
+31. **Logging y configuración profesional**
+    Uso del módulo `logging` para registrar eventos, niveles de severidad, configuración por archivo y buenas prácticas. Separar configuración de código usando archivos `.env` o YAML.
+
+32. **Construcción de herramientas de línea de comandos (CLI)**
+    Uso de `argparse` y librerías como `click` para crear comandos elegantes. Soporte de opciones, subcomandos y mensajes de ayuda para distribuir utilidades a otras personas.
+
+33. **Concurrencia I: hilos y procesos**
+    Diferencia entre CPU-bound y IO-bound, módulos `threading` y `multiprocessing`, ejemplos de descarga concurrente de archivos o procesamiento paralelo. Riesgos y cuándo realmente conviene usarlos.
+
+34. **Concurrencia II: programación asíncrona**
+    Conceptos de `async`/`await`, bucle de eventos, módulo `asyncio` y comparación con hilos tradicionales. Pequeño servidor asíncrono de ejemplo que maneja múltiples conexiones sin bloquearse.
+
+35. **Redes: sockets y protocolos básicos**
+    Modelo cliente-servidor, apertura de sockets TCP y UDP, envío y recepción de mensajes. Construcción de un chat mínimo en consola para comprender cómo viajan los datos por Internet.
+
+36. **Interfaces gráficas I: Tkinter esencial**
+    Ventanas, botones, etiquetas y campos de texto usando Tkinter incluido en la biblioteca estándar. Eventos, callbacks y primer mini-proyecto: una calculadora gráfica sencilla.
+
+37. **Interfaces gráficas II: GUIs modernas con Qt o similares**
+    Introducción a PyQt/PySide, diseño visual con herramientas de arrastrar y soltar, señales y slots. Construcción de una pequeña app de notas con menús, íconos y guardado en disco.
+
+38. **Python y la web: introducción a frameworks**
+    Concepto de aplicación web, patrón MVC y frameworks como Flask o FastAPI. Rutas, templates básicos y APIs REST. Levantar un pequeño servicio local que responda en JSON.
+
+39. **Procesamiento de datos y análisis básico**
+    Uso de `pandas` y `numpy` para cargar CSV, limpiar datos, realizar agregaciones y generar estadísticas simples. Scripts para informes rápidos sin necesidad de herramientas pesadas externas.
+
+40. **Visualización de datos con Python**
+    Gráficos de líneas, barras e histogramas con `matplotlib` o `seaborn`. Personalización de ejes, títulos y estilos. Exportación de imágenes para informes, presentaciones o dashboards sencillos.
+
+41. **Automatización de tareas ofimáticas**
+    Lectura y escritura de hojas de cálculo con `openpyxl`, generación de PDFs básicos, manipulación de documentos. Ejemplos orientados a reportes administrativos y trabajos de oficina.
+
+42. **Interacción con hardware y sistema operativo**
+    Lectura de información del sistema, monitoreo de recursos, scripts de mantenimiento. Una introducción suave a la automatización de tareas de administración sin entrar aún en bajo nivel.
+
+43. **Buenas prácticas de estilo y legibilidad**
+    PEP 8, nombres claros, comentarios útiles, uso de `black` y linters. Cómo escribir código que otros puedan leer y mantener, y por qué esto es clave para trabajar en equipo.
+
+44. **Estructura profesional de proyectos**
+    Organización de carpetas, módulos, paquetes, tests, documentación y configuración. Creación de un esqueleto de proyecto estándar que puedas reutilizar para nuevas ideas.
+
+45. **Distribución de paquetes y publicación en PyPI**
+    Creación de `pyproject.toml`, empaquetado con herramientas modernas, versionado semántico y subida del paquete a PyPI. Cómo compartir tus librerías con el mundo de manera ordenada.
+
+46. **Documentación viva: de docstrings a sitios web**
+    Uso de docstrings consistentes, generación automática de documentación con Sphinx o MkDocs, publicación estática. Convertir tu código en un producto entendible por la comunidad.
+
+47. **Patrones de diseño en Python**
+    Singleton, Factory, Strategy, Observer y otros patrones adaptados al estilo dinámico de Python. Ejemplos claros y pragmáticos, evitando sobreingeniería pero con mirada profesional.
+
+48. **Seguridad básica en tus scripts y aplicaciones**
+    Manejo seguro de contraseñas, variables de entorno, sanitización de entradas, riesgos de inyección y uso de librerías. Buenas prácticas mínimas para no exponer datos ni usuarios.
+
+49. **De script suelto a aplicación completa**
+    Integrar todo: configuración, módulos, base de datos, interfaz (CLI o GUI), tests y documentación. Desarrollo guiado de un proyecto ejemplo que acompañe todo el capítulo.
+
+50. **Tu camino como desarrollador Python avanzado**
+    Rutas de especialización: data science, web, automatización, devops, IA. Cómo seguir aprendiendo, construir portafolio, contribuir a proyectos open source y transformar Python en una carrera sostenible.
